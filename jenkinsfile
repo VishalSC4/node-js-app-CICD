@@ -4,7 +4,7 @@ pipeline {
     environment {
         SERVER_IP      = '13.233.255.218'
         SSH_CREDENTIAL = 'node-app-key'
-        REPO_URL       = 'https://github.com/VishalSC4/Sample-nodejs-file.git'
+        REPO_URL       = 'https://https://github.com/VishalSC4/node-js-app-CICD'
         BRANCH         = 'main'
         REMOTE_USER    = 'ubuntu'
         REMOTE_PATH    = '/home/ubuntu/node-app'
